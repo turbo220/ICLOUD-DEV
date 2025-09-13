@@ -1,0 +1,5 @@
+{
+  "name": "iCloud Service Dashboard",
+  "description": "A professional dashboard for technicians to manage and track iCloud unlock requests for Apple devices. View requests, update statuses, and see pricing information in one place.",
+  "requestFramePermissions": []
+}
